@@ -12,7 +12,7 @@
 
 #### Experience
 
-- <small>CEO @ [EcoGPT](https://ecogpt.com) (6M users, 638k trees planted)</small>
+- <small>CEO @ [EcoGPT](https://ecogpt.com) (6M users, 825k trees planted)</small>
 
 #### Accomplishments
 
